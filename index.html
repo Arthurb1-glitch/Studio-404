@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio 404 - Sistema Operacional</title>
+  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Site oficial da Studio 404">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="scanlines"></div>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="retro-icon">💾</span>
+        <h1>Studio_404.exe</h1>
+      </div>
+
+      <button class="hamburger retro-btn" id="btn-hamburger" aria-label="Abrir menu">☰ MENU</button>
+
+      <nav class="desktop" aria-label="Menu principal">
+        <a href="index.html" class="retro-btn">Início</a>
+        <a href="portifolio.html" class="retro-btn">Portfólio</a>
+        <a href="sobrenos.html" class="retro-btn">Sobre nós</a>
+        <a href="contato.html" class="retro-btn">Contato</a>
+      </nav>
+    </div>
+
+    <nav class="mobile retro-window" id="mobile-menu" role="navigation">
+      <div class="window-bar">
+        <span>Menu.exe</span>
+        <span class="close-btn">X</span>
+      </div>
+      <div class="window-content">
+        <a href="index.html">Início</a>
+        <a href="portifolio.html">Portfólio</a>
+        <a href="sobrenos.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="desktop-area">
+    
+    <section class="hero-section retro-window terminal-window">
+      <div class="window-bar terminal-bar">
+        <span>C:\SYSTEM\CMD.EXE</span>
+        <div class="window-controls">
+          <span>_</span><span>□</span><span>X</span>
+        </div>
+      </div>
+      <div class="terminal-content">
+        <br>
+        <h1>A RESPOSTA CERTA PARA QUEM CANSOU DE ERROS_</h1>
+        <p class="blink">█</p>
+      </div>
+    </section>
+    
+    <section class="retro-window">
+      <div class="window-bar">
+        <span></span>
+        <div class="window-controls"><span>X</span></div>
+      </div>
+      <div class="window-body">
+        <h2>Por que devo ter um site?</h2>
+        <div class="porque-texto">
+          <p>
+            Ter um site hoje não é mais um luxo, é uma necessidade. Ele funciona como a 
+            <strong>vitrine digital do seu negócio</strong>, disponível 24/7.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="offers">
+      <h2 class="section-title-retro"></h2>
+      <div class="grid">
+        <article class="card retro-window">
+          <div class="window-bar"><span></span></div>
+          <div class="window-body">
+            <h3>Criação de sites</h3>
+            <p>Sites modernos com estética única e adaptados para todos os dispositivos.</p>
+          </div>
+        </article>
+
+        <article class="card retro-window">
+          <div class="window-bar"><span></span></div>
+          <div class="window-body">
+            <h3>Otimização de SEO</h3>
+            <p>Hackeie o algoritmo do Google para atrair mais clientes.</p>
+          </div>
+        </article>
+
+        <article class="card retro-window">
+          <div class="window-bar"><span></span></div>
+          <div class="window-body">
+            <h3>Manutenção</h3>
+            <p>Atualização e suporte técnico para que seu sistema nunca trave.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tech-stack retro-window">
+      <div class="window-bar"><span>  </span></div>
+      <div class="window-body">
+        <h2>Tecnologias</h2>
+        <div class="tech-icons">
+          <div class="icon-box"><img src="Html.png" alt="HTML"><span>HTML5</span></div>
+          <div class="icon-box"><img src="Css.png" alt="CSS"><span>CSS3</span></div>
+          <div class="icon-box"><img src="Java.png" alt="Java"><span>JS</span></div>
+        </div>
+        <p class="tech-note">> Status: Dominando as linguagens.</p>
+      </div>
+    </section>
+
+    <section class="cta retro-window alert-box">
+      <div class="window-bar"><span></span></div>
+      <div class="window-body cta-content">
+        <img src="https://win98icons.alexmeub.com/icons/png/msg_warning-0.png" alt="Alerta" style="width: 32px; margin-bottom: 10px;">
+        <h1>Transforme sua ideia em realidade!</h1>
+        <p>Deseja levar sua presença online para o próximo nível?</p>
+        <div class="cta-buttons">
+            <a href="contato.html" class="cta-button retro-btn">Sim</a>
+            <a href="#" class="cta-button retro-btn">Cancelar</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="statusbar">
+      <span>Start</span>
+      <span class="divider">|</span>
+      <span>&copy; Studio 404 <span id="ano"></span></span>
+      <span class="divider">|</span>
+      <span id="clock">12:00 PM</span>
+    </div>
+  </footer>
+
+</body>
+</html>

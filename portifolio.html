@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio 404 - Meus Projetos</title>
+  <script src="main.js" defer></script>
+  <link rel="stylesheet" href="style.css">
+  <meta name="description" content="Portifólio da nossa empresa">
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=VT323&display=swap" rel="stylesheet">
+
+  
+  <div class="scanlines"></div>
+
+  <header>
+    <div class="container topbar">
+      <div class="brand">
+        <span class="retro-icon">💾</span>
+        <h1>Studio_404.exe</h1>
+      </div>
+
+      <button class="hamburger retro-btn" id="btn-hamburger" aria-label="Abrir menu">☰ MENU</button>
+
+      <nav class="desktop" aria-label="Menu principal">
+        <a href="index.html" class="retro-btn">Início</a>
+        <a href="portifolio.html" class="retro-btn active-btn">Portfólio</a>
+        <a href="sobrenos.html" class="retro-btn">Sobre nós</a>
+        <a href="contato.html" class="retro-btn">Contato</a>
+      </nav>
+    </div>
+
+    <nav class="mobile retro-window" id="mobile-menu" role="navigation">
+      <div class="window-bar">
+        <span>Menu.exe</span>
+        <span class="close-btn">X</span>
+      </div>
+      <div class="window-content">
+        <a href="index.html">Início</a>
+        <a href="portifolio.html">Portfólio</a>
+        <a href="sobrenos.html">Sobre nós</a>
+        <a href="contato.html">Contato</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="desktop-area">
+
+    <section class="retro-window" style="margin-top: 30px;">
+      <div class="window-bar">
+        <span>Visualizador de Projetos</span>
+        <div class="window-controls"><span>_</span><span>□</span><span>X</span></div>
+      </div>
+      
+      <div class="window-body">
+        
+        <div style="background: white; color: black; padding: 10px; border: 2px inset #ccc; margin-bottom: 20px; font-family: 'Courier New', monospace;">
+
+
+        <div id="project-viewer">
+            <article class="card retro-window" style="margin: 0; max-width: 100%; box-shadow: none;">
+                <div class="window-bar"><span id="project-title">Carregando...</span></div>
+                
+                <div class="window-body" style="text-align: center;">
+                  <div style="border: 2px inset white; margin-bottom: 10px; background: #000; min-height: 200px; display: flex; align-items: center; justify-content: center;">
+                    <img id="project-img" src="" alt="Projeto" style="display: block; width: 100%; max-height: 400px; object-fit: cover;">
+                  </div>
+                  
+                  <a id="project-link" href="#" target="_blank" class="retro-btn" style="width: 100%;">
+                    Ver Projeto
+                  </a>
+                </div>
+            </article>
+        </div>
+
+        <div class="carousel-controls">
+            <button class="nav-btn" onclick="mudarProjeto(-1)">
+                <span class="arrow-icon">◄</span> Anterior
+            </button>
+            
+            <div class="file-counter">
+                Arquivo <span id="current-index">1</span> de <span id="total-count">3</span>
+            </div>
+
+            <button class="nav-btn" onclick="mudarProjeto(1)">
+                Próximo <span class="arrow-icon">►</span>
+            </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="retro-window">
+      <div class="window-bar">
+        <div class="window-controls"><span>?</span></div>
+      </div>
+      
+      <div class="window-body">
+        <h3 style="margin-bottom: 10px;">> Compilando novos projetos...</h3>
+        <p style="margin-bottom: 20px;">[██████████░░░░] 65% Carregando</p>
+
+        <div class="grid" style="justify-content: start;">
+           
+           <article class="card retro-window" style="margin: 0; max-width: 100%;">
+            <div class="window-bar"><span>Printcon</span></div>
+            <div class="window-body" style="text-align: center;">
+               <div style="border: 2px inset white; margin-bottom: 10px; position: relative;">
+                <img src="printcon.png" alt="Printcon" style="display: block; width: 100%; filter: grayscale(100%);">
+                <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); background: yellow; color: black; padding: 5px; border: 1px solid black; font-weight: bold; text-transform: uppercase;">Em Obras</div>
+              </div>
+              <button class="retro-btn" disabled style="width: 100%; color: #555; cursor: not-allowed;">
+                Aguarde...
+              </button>
+            </div>
+          </article>
+
+          </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="statusbar">
+      <span class="start-btn">🏁 Start</span>
+      <span class="divider">|</span>
+      <span>&copy; Studio 404 <span id="ano"></span></span>
+      <span class="divider">|</span>
+      <span id="clock">12:00 PM</span>
+    </div>
+  </footer>
+
+  <script>
+    const meusProjetos = [
+        {
+            titulo: "TechWave.html",
+            imagem: "TechWave.png",
+            link: "https://arthurb1-glitch.github.io/TechWave/"
+        },
+        {
+            titulo: "Advocacia.html",
+            imagem: "Bretzke&Bretzke.png",
+            link: "https://arthurb1-glitch.github.io/Bretzke-Bretzke/"
+        },
+        {
+            titulo: "Cardio_System.html",
+            imagem: "cardiologista.png",
+            link: "https://arthurb1-glitch.github.io/Cardiologista/"
+        },
+        {
+            titulo: "Novo_Caminho.html",
+            imagem: "Novo-Caminho.png",
+            link: "https://arthurb1-glitch.github.io/Novo-Caminho/"
+        }
+    ];
+
+    let indiceAtual = 0;
+    const tituloEl = document.getElementById('project-title');
+    const imgEl = document.getElementById('project-img');
+    const linkEl = document.getElementById('project-link');
+    const contadorEl = document.getElementById('current-index');
+    const totalEl = document.getElementById('total-count');
+    
+    // Atualiza o total de projetos na tela
+    totalEl.innerText = meusProjetos.length;
+    
+    // Inicia carregando o primeiro
+    carregarProjeto(indiceAtual);
+
+    function carregarProjeto(index) {
+        const projeto = meusProjetos[index];
+        tituloEl.innerText = projeto.titulo;
+        imgEl.src = projeto.imagem;
+        imgEl.alt = projeto.titulo;
+        linkEl.href = projeto.link;
+        contadorEl.innerText = index + 1;
+    }
+
+    function mudarProjeto(direcao) {
+        indiceAtual += direcao;
+        if (indiceAtual >= meusProjetos.length) {
+            indiceAtual = 0;
+        } else if (indiceAtual < 0) {
+            indiceAtual = meusProjetos.length - 1;
+        }
+        carregarProjeto(indiceAtual);
+    }
+  </script>
+
+</body>
+</html>
